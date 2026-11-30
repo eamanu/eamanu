@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 
-- 🔭 I’m currently working on [Onapsis](http://onapsis.com)
+- 🔭 I’m currently working on [Satellogic](http://satellogic.com/)
 - [Debian Developer](https://qa.debian.org/developer.php?login=eamanu%40yaerobi.com)
 - FSF Member
 - PSF [Contributing Member](https://www.python.org/psf/membership/#what-membership-classes-are-there)
