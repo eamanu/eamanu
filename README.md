@@ -1,9 +1,8 @@
 ### Hi there 👋
 
 
-- 🔭 I’m currently working on [Satellogic](http://satellogic.com/)
 - [Debian Developer](https://qa.debian.org/developer.php?login=eamanu%40yaerobi.com)
-- FSF Member
+- 🔭 I’m currently working on [Satellogic](http://satellogic.com/)
 - PSF [Contributing Member](https://www.python.org/psf/membership/#what-membership-classes-are-there)
 - Free & Open Source enthusiast 
 - 📫 How to reach me: eamanu@yaerobi.com, eamanu@members.fsf.org ... IRC: eamanu
